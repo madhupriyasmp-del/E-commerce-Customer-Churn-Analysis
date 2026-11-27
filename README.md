@@ -14,7 +14,7 @@ End-to-end data analytics project using Python (Google Colab) and Power BI to un
 * [Limitations](#13-limitations)
 * [Conclusion](#14-conclusion)
 * [Author](#15-author)
- # Project Overview
+ # 📊 Project Overview
 
 This project cleans, transforms, analyses and visualises an e-commerce dataset made up of four related tables: Customers, Transactions, Products and Interactions.
 
@@ -23,7 +23,7 @@ Power BI is used for data modelling, DAX measures and an interactive two-page da
 
 Business domain: E-commerce – Customer Behaviour and Retention Analytics
 
-# Objectives
+# 🎯Objectives
 * Identify customer churn patterns, trends and the key factors influencing retention using EDA.
 * Clean, transform and preprocess customer, transaction and product data for accuracy and consistency.
 * Analyse purchasing behaviour, transaction frequency, product preferences and engagement patterns.
@@ -31,7 +31,7 @@ Business domain: E-commerce – Customer Behaviour and Retention Analytics
 * Identify churn risks and customer segments that need retention strategies.
 * Provide actionable, data-driven recommendations to reduce churn and improve retention.
 
-# Dataset Information
+# 🗂️ Dataset Information
 * Domain	E-commerce – Customer Behaviour and Retention
 * Format	CSV (Comma-Separated Values)
 * Tables	4 (customers, transactions, products, interactions)
@@ -70,13 +70,13 @@ Business domain: E-commerce – Customer Behaviour and Retention Analytics
 * interaction_timestamp - Date and time of the interaction
 * channel	- Medium used (website, mobile app, email)
 
-# Tools & Technologies
+# 🛠️ Tools & Technologies
 🐍 Python in Google Colab – Pandas, NumPy (cleaning & transformation); Matplotlib, Seaborn (visualisation) <br>
  📊 Power BI – data modelling, DAX measures, interactive dashboard <br>
 🐙 GitHub – storage of raw and cleaned datasets <br>
 📁 CSV – data storage format <br>
 
-# Data Cleaning & Pre-Processing
+# 🧹 Data Cleaning & Pre-Processing
 | Task |Action taken |
 | :--- | :--- |
 | Initial checks |	head, tail, shape, info, describe, distinct values, null and duplicate counts on all four tables |
@@ -96,7 +96,7 @@ revenue = quantity × price × (1 − discount) <br>
 CLV     = sum of revenue per customer <br>
 recency = analysis_date − last_purchase_date  (in days) <br>
 
-## Python EDA (Google Colab)
+## 🔍 Python EDA (Google Colab)
 
 The notebook is organised in stages:
 
@@ -118,7 +118,7 @@ Analysis types covered: **Descriptive, Diagnostic, Predictive (indicative) and P
 
 ---
 
-##  Data Modelling & DAX (Power BI)
+## 🧩 Data Modelling & DAX (Power BI)
 
 **Data model:** star-schema style – `customers` and `products` act as dimension (lookup) tables; `transactions` and `interactions` act as fact tables, linked through `customer_id` and `product_id`.
 
@@ -136,7 +136,7 @@ Churn Rate      = DIVIDE([Churned Customers], [Total Customers], 0)
 
 ---
 
-## Power BI Dashboard Overview
+## 📈 Power BI Dashboard Overview
 
 The report has **two pages**.
 
@@ -162,7 +162,7 @@ The report has **two pages**.
 
 ---
 
-##  Key Insights
+## 💡 Key Insights
 
 ### Overview
 - **8,000** customers are registered, but only **1,002 (~12.5%)** have purchased; the other ~7K are *No Purchase*.
@@ -190,7 +190,7 @@ The report has **two pages**.
 
 ---
 
-##  Business Recommendations
+## 🚀 Business Recommendations
 
 1. **Target the Low segment first** – re-engagement campaigns, personalised offers and win-back discounts for customers nearing 90 days.
 2. **Protect High and Medium customers** – loyalty benefits for repeat buyers, who drive most revenue and rarely churn.
@@ -201,7 +201,7 @@ The report has **two pages**.
 
 ---
 
-##  Limitations
+## ⚠️ Limitations
 
 - Churn is based on a single 90-day inactivity rule; a different threshold would change results.
 - Only 1,002 of 8,000 customers have transactions, so churn statistics describe **buyers only**.
@@ -209,13 +209,13 @@ The report has **two pages**.
 
 ---
 
-## Conclusion
+## 🏁 Conclusion
 
 Python and Power BI worked well together for an end-to-end analysis, from raw CSV files to an interactive dashboard. Churn is concentrated in the **Low customer segment** and is driven by **low purchase frequency and long inactivity**, not by acquisition channel. Focusing retention effort on at-risk Low-segment customers, rewarding repeat buyers and converting the large No Purchase group offers the clearest path to reducing churn and increasing revenue.
 
 ---
 
-##  Author
+## 👩‍💻 Author
 
 **Madhu Priya S**
 Data Research Specialist | Aspiring Data Analyst
