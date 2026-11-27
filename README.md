@@ -1,20 +1,23 @@
 # 🛒 E-Commerce Customer Churn Analysis
+
 End-to-end data analytics project using Python (Google Colab) and Power BI to understand customer behaviour, identify churn patterns and recommend retention strategies.
-# 📑 Table of Contents
-* [Project Overview](#1-project-overview)
-* [Objectives](#2-objectives)
-* [Dataset Information](#3-dataset-information)
-* [Tools & Technologies](#4-tools--technologies)
-* [Data Cleaning & Pre-Processing](#7-data-cleaning--pre-processing)
-* [Python EDA (Google Colab)](#8-python-eda-google-colab)
-* [Data Modelling & DAX (Power BI)](#9-data-modelling--dax-power-bi)
-* [Power BI Dashboard Overview](#10-power-bi-dashboard-overview)
-* [Key Insights](#11-key-insights)
-* [Business Recommendations](#12-business-recommendations)
-* [Limitations](#13-limitations)
-* [Conclusion](#14-conclusion)
-* [Author](#15-author)
- # 📊 Project Overview
+
+## 📑 Table of Contents
+- [Project Overview](#-project-overview)
+* [Objectives](#-objectives)
+* [Dataset Information](#-dataset-information)
+* [Tools & Technologies](#-tools--technologies)
+* [Data Cleaning & Pre-Processing](#-data-cleaning--pre-processing)
+* [Python EDA (Google Colab)](#-python-eda-google-colab)
+* [Data Modelling & DAX (Power BI)](#-data-modelling--dax-power-bi)
+* [Power BI Dashboard Overview](#-power-bi-dashboard-overview)
+* [Key Insights](#-key-insights)
+* [Business Recommendations](#-business-recommendations)
+* [Limitations](#-limitations)
+* [Conclusion](#-conclusion)
+* [Author](#-author)
+  
+ ## 📊 Project Overview
 
 This project cleans, transforms, analyses and visualises an e-commerce dataset made up of four related tables: Customers, Transactions, Products and Interactions.
 
@@ -23,7 +26,7 @@ Power BI is used for data modelling, DAX measures and an interactive two-page da
 
 Business domain: E-commerce – Customer Behaviour and Retention Analytics
 
-# 🎯Objectives
+## 🎯Objectives
 * Identify customer churn patterns, trends and the key factors influencing retention using EDA.
 * Clean, transform and preprocess customer, transaction and product data for accuracy and consistency.
 * Analyse purchasing behaviour, transaction frequency, product preferences and engagement patterns.
@@ -31,7 +34,7 @@ Business domain: E-commerce – Customer Behaviour and Retention Analytics
 * Identify churn risks and customer segments that need retention strategies.
 * Provide actionable, data-driven recommendations to reduce churn and improve retention.
 
-# 🗂️ Dataset Information
+## 🗂️ Dataset Information
 * Domain	E-commerce – Customer Behaviour and Retention
 * Format	CSV (Comma-Separated Values)
 * Tables	4 (customers, transactions, products, interactions)
@@ -47,6 +50,7 @@ Business domain: E-commerce – Customer Behaviour and Retention Analytics
 * acquisition_channel -	How the customer was acquired (Ads, Organic, Referral)
 * age	- Age of the customer
 * gender - 	Gender of the customer
+  
 ## transactions.csv
 * transaction_id	- Unique ID of each transaction
 * customer_id	- Customer who made the purchase
@@ -55,12 +59,14 @@ Business domain: E-commerce – Customer Behaviour and Retention Analytics
 * quantity	- Units purchased
 * price -	Price of the product
 * discount	- Discount applied to the transaction
+  
 ## products.csv
 * product_id -	Unique ID of each product
 * category -	Product category
 * price -	Selling price
 * cost -	Cost to produce or purchase the product
 * launch_date -	Date the product was introduced
+  
 ## interactions.csv
 
 * interaction_id -	Unique ID of each interaction
@@ -70,13 +76,13 @@ Business domain: E-commerce – Customer Behaviour and Retention Analytics
 * interaction_timestamp - Date and time of the interaction
 * channel	- Medium used (website, mobile app, email)
 
-# 🛠️ Tools & Technologies
+## 🛠️ Tools & Technologies
 🐍 Python in Google Colab – Pandas, NumPy (cleaning & transformation); Matplotlib, Seaborn (visualisation) <br>
  📊 Power BI – data modelling, DAX measures, interactive dashboard <br>
 🐙 GitHub – storage of raw and cleaned datasets <br>
 📁 CSV – data storage format <br>
 
-# 🧹 Data Cleaning & Pre-Processing
+## 🧹 Data Cleaning & Pre-Processing
 | Task |Action taken |
 | :--- | :--- |
 | Initial checks |	head, tail, shape, info, describe, distinct values, null and duplicate counts on all four tables |
@@ -88,7 +94,7 @@ Business domain: E-commerce – Customer Behaviour and Retention Analytics
 |Outliers	|CLV is right-skewed; high-value customers were reviewed with a boxplot and retained as genuine buyers|
 |Output	|Four cleaned CSV files saved for use in Power BI|
 
-# Churn Definition
+## Churn Definition
 
 A customer who has purchased before but has not purchased in the last 90 days (measured from the analysis date) is classified as Churned; otherwise Active. Customers who never purchased are reported separately as No Purchase.
 
