@@ -5,7 +5,7 @@ End-to-end data analytics project using Python (Google Colab) and Power BI to un
 ## 📑 Table of Contents
 - [Project Overview](#-project-overview)
 - [Objectives](#-objectives)
-- [Dataset Information](#-dataset--information)
+- [Dataset Information](#-dataset-information)
 - [Tools & Technologies](#-tools--technologies)
 - [Data Cleaning & Pre-Processing](#-data-cleaning--pre-processing)
 - [Python EDA (Google Colab)](#-python-eda-google-colab)
