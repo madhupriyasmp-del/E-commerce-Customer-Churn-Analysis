@@ -227,4 +227,4 @@ Python and Power BI worked well together for an end-to-end analysis, from raw CS
 Data Research Specialist | Aspiring Data Analyst
 
 
-- 🐙 GitHub: [madhupriyasmp-del](https://github.com/madhupriyasmp-del)
+- 🐙 GitHub: [[madhupriyasmp-del](https://github.com/madhupriyasmp-del)](https://github.com/madhupriyasmp-del/E-commerce-Customer-Churn-Analysis)
