@@ -26,7 +26,7 @@ Power BI is used for data modelling, DAX measures and an interactive two-page da
 
 Business domain: E-commerce – Customer Behaviour and Retention Analytics
 
-## 🎯Objectives
+## 🎯 Objectives
 * Identify customer churn patterns, trends and the key factors influencing retention using EDA.
 * Clean, transform and preprocess customer, transaction and product data for accuracy and consistency.
 * Analyse purchasing behaviour, transaction frequency, product preferences and engagement patterns.
@@ -34,7 +34,7 @@ Business domain: E-commerce – Customer Behaviour and Retention Analytics
 * Identify churn risks and customer segments that need retention strategies.
 * Provide actionable, data-driven recommendations to reduce churn and improve retention.
 
-## 🗂️ Dataset Information
+## 🗂️  Dataset Information
 * Domain	E-commerce – Customer Behaviour and Retention
 * Format	CSV (Comma-Separated Values)
 * Tables	4 (customers, transactions, products, interactions)
