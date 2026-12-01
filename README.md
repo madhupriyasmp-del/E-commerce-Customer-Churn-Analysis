@@ -34,7 +34,7 @@ Business domain: E-commerce – Customer Behaviour and Retention Analytics
 * Identify churn risks and customer segments that need retention strategies.
 * Provide actionable, data-driven recommendations to reduce churn and improve retention.
 
-## 🗂️  Dataset Information
+## 🗂️ Dataset Information
 * Domain	E-commerce – Customer Behaviour and Retention
 * Format	CSV (Comma-Separated Values)
 * Tables	4 (customers, transactions, products, interactions)
